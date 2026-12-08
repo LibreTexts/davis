@@ -1,3 +1,10 @@
+# [1.12.0](https://github.com/LibreTexts/davis/compare/v1.11.4...v1.12.0) (2026-12-08)
+
+
+### Features
+
+* trace and collapsible components ([#25](https://github.com/LibreTexts/davis/issues/25)) ([3eab468](https://github.com/LibreTexts/davis/commit/3eab468dd4d2d0cfc868fa5058d9e888e5ef8f8b))
+
 ## [1.11.4](https://github.com/LibreTexts/davis/compare/v1.11.3...v1.11.4) (2026-08-27)
 
 
